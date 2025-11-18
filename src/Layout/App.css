@@ -1,0 +1,341 @@
+body{
+    background-color: rgb(4, 16, 41);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('./2208.q703.031.F.m004.c7.FP movie film cinema poster banner.jpg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+}
+.imge{
+  width: 20px;
+}
+header{
+    font-size: 2rem;
+    width: 200px;
+}
+header span{
+    color: purple;
+}
+.erreur{
+    color: red;
+}
+.search-div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f5f5f5;
+  border-radius: 25px;
+  padding: 10px 15px;
+  width: 330px;
+  margin: 20px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.search-div:hover {
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.search-div input {
+  border: none;
+  outline: none;
+  background: transparent;
+  flex: 1;
+  font-size: 16px;
+  color: #333;
+}
+
+.search-div input::placeholder {
+  color: #7e7e7e;
+  font-style: italic;
+}
+
+.search-div svg {
+  font-size: 19px;
+
+}
+
+
+.app {
+  min-height: 100vh;
+  background-color: #0f171e;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+section{
+    display: grid;
+    margin: 10px;
+    padding: 10px;
+    grid-template-columns: repeat(5,auto);
+}
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #0f171e 0%, #1a242f 100%);
+  gap: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+  height: 4rem;
+  will-change: filter;
+  transition: filter 300ms;
+}
+h4{
+    text-align: center;
+}
+.loader{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+input{
+    font-size: 1.03rem;
+    background-color: #061051;
+    border: none;
+    border-radius: 40px;
+    padding: 15px;
+    color: white;
+}
+input::placeholder{
+    color: white;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+header{
+    margin-left: 40%;
+}
+
+.header-text {
+  text-align: center;
+}
+
+.header-text p {
+  margin: 0.5rem 0 0 0;
+  opacity: 0.8;
+}
+
+.highlight {
+  color: #00b8e6;
+  font-weight: bold;
+}
+
+.search-nav {
+  padding: 1rem 2rem;
+  background-color: #1a242f;
+  border-bottom: 1px solid #233445;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  max-width: 500px;
+  margin: 0 auto;
+  background: rgb(8, 7, 81);
+  border-radius: 25px;
+  padding: 0.5rem 1rem;
+}
+
+.search-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+  opacity: 0.7;
+}
+
+.search {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  padding: 0.5rem;
+  outline: none;
+}
+
+.search::placeholder {
+  color: rgba(62, 56, 56, 0.5);
+}
+
+.movies-section {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.movies-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #fff;
+  font-size: 2rem;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.movies-section h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(90deg, #00b8e6, #0f171e);
+}
+
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  gap: 1rem;
+}
+
+.error-message {
+  text-align: center;
+  padding: 2rem;
+  background-color: rgba(255, 0, 0, 0.1);
+  border-radius: 8px;
+  color: #ff6b6b;
+  max-width: 500px;
+  margin: 0 auto;
+  border: 1px solid rgba(255, 0, 0, 0.2);
+}
+
+.no-movies {
+  text-align: center;
+  padding: 3rem;
+  color: #aaa;
+  font-size: 1.2rem;
+}
+
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 equal columns */
+  gap: 1.5rem;
+}
+
+
+.movie-card {
+  background: linear-gradient(135deg, #365474 0%, #061051 100%);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.movie-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.card-image-container {
+  height: 200px;
+  overflow: hidden;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.movie-card:hover .card-image {
+  transform: scale(1.05);
+}
+
+.card-content {
+  padding: 1rem;
+}
+
+.card-title {
+  font-size: 1rem;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #fff;
+  text-align: center;
+  font-weight: 600;
+}
+
+
+@media (max-width: 1200px) {
+  .movies-grid {
+    grid-template-columns: repeat(3, 1fr); /* 3 columns on medium screens */
+  }
+}
+
+@media (max-width: 900px) {
+  .movies-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on tablets */
+  }
+}
+
+
+@media (max-width: 600px) {
+  .movies-grid {
+    grid-template-columns: 1fr; /* 1 column on mobile */
+  }
+  
+  .app-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  
+  .card-image-container {
+    height: 250px;
+  }
+}
+.menu {
+  position: fixed;       /* keep it stuck at the top */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(rgb(113, 113, 208),lightblue);      /* dark background for navbar */
+  padding: 10px 0;
+  z-index: 1000;
+  font-size: 1.5rem;
+}
+
+.menu ul {
+  display: flex;         /* horizontal layout */
+  justify-content: space-around; /* equal space between items */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  color: white;
+}
+
+.menu .linkMovie {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+}
+
+.menu .linkMovie:hover {
+  background: #84c1e1;
+  border-radius: 5px;
+}
+
+/* push the Outlet down so it doesn't overlap with menu */
+div > .menu + div {
+  margin-top: 70px;   /* adjust height depending on navbar size */
+}
