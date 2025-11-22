@@ -7,7 +7,7 @@ export default function FormSign() {
     const email = useRef(null);
     const {setIsLoggedIn} = useContext(Context)
     const password = useRef(null);
-      const navigate = useNavigate()
+    const navigate = useNavigate()
     const FullName = useRef(null);
     const phoneNumber = useRef(null);
     const [errors, setErrors] = useState({});
